@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flexbox Example</title>
+  <style>
+    .container1{
+      display: flex;
+      width: 100%;
+      height: 200px;
+      border: 2px solid #2389;
+    }
+
+    .box {
+      color: white;
+      text-align: start;
+      padding: 20px;
+      font-family: sans-serif;
+    }
+
+    .box1 {
+      background-color: #3498db;
+      flex: 1 1 100px; /* grow: 1, shrink: 1, basis: 100px */
+    }
+
+    .box2 {
+      background-color: #e67e22;
+      flex: 2 1 150px; /* grow: 2, shrink: 1, basis: 150px */
+    }
+
+    .box3 {
+      background-color: #2ecc71;
+      flex: 1 2 200px; /* grow: 1, shrink: 2, basis: 200px */
+    }
+
+    .container2{
+      display: flex;
+      align-items:center;
+      width: 100%;
+      height: 200px;
+      gap:10px;
+      border: 2px solid #555;
+    }
+
+    .box {
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-family: sans-serif;
+      
+    }
+
+    .boxA {
+      background-color: #3498db;
+      flex: 1 1 100px; /* grow: 1, shrink: 1, basis: 100px */
+    }
+
+    .boxB {
+      background-color: #3498db;
+      flex: 2 1 150px; /* grow: 2, shrink: 1, basis: 150px */
+    }
+
+    .boxC {
+      background-color: #3498db;
+      flex: 1 2 200px; /* grow: 1, shrink: 2, basis: 200px */
+    }
+    .container3{
+      display: flex;
+      width: 100%;
+      height: 200px;
+      padding:20px;
+      border: 2px solid #555;
+    }
+
+    .box {
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-family: sans-serif;
+      
+    }
+
+    .boxP {
+      background-color: #3498db;
+      flex: 1 1 100px; /* grow: 1, shrink: 1, basis: 100px */
+    }
+
+    .boxQ {
+      background-color: #3498db;
+      flex: 2 1 150px; /* grow: 2, shrink: 1, basis: 150px */
+    }
+
+    .boxR {
+      background-color: #e67e22 ;
+      flex: 1 2 200px; /* grow: 1, shrink: 2, basis: 200px */
+    }
+    .container4{
+      display: flex;
+      width: 100%;
+      height: 200px;
+      padding:20px;
+      border: 2px solid #555;
+    }
+
+    .box {
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-family: sans-serif;
+      
+    }
+
+    .boxX {
+      background-color: #e67e22;
+      flex: 1 1 100px; /* grow: 1, shrink: 1, basis: 100px */
+    }
+
+    .boxY {
+      background-color: #2ecc71;
+      flex: 2 1 150px; /* grow: 2, shrink: 1, basis: 150px */
+    }
+
+    .boxZ {
+      background-color: #3498db;
+      flex: 1 2 200px; /* grow: 1, shrink: 2, basis: 200px */
+    }
+  </style>
+  
+</head>
+<body>
+
+  <div class="container1">
+    <div class="box box1">Box 1</div>
+    <div class="box box2">Box 2</div>
+    <div class="box box3">Box 3</div>
+  </div>
+  
+  <div class="container2">
+    <div class="box boxA">Box A</div>
+    <div class="box boxB">this is some longer content</div>
+    <div class="box boxC">Box C</div>
+  </div>
+  <div class="container3">
+    <div class="box boxP">child</div>
+    <div class="box boxQ">this is some longer content</div>
+    <div class="box boxR">child</div>
+  </div>
+    <div class="container4">
+    <div class="box boxX">Father</div>
+    <div class="box boxY">Mother</div>
+    <div class="box boxZ">child</div>
+  </div>
+</body>
+
+</html>
